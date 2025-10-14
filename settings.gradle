@@ -1,1 +1,13 @@
 rootProject.name = 'genealogy'
+
+include 'gateway-service'
+include 'auth-service'
+include 'tree-service'
+include 'genealogy-auth'
+include 'genealogy-gateway'
+include 'genealogy-e2e'
+include 'genealogy-tree'
+include 'genealogy-userdata'
+include 'genealogy-familytree'
+include 'genealogy-media'
+include 'genealogy-notify'
